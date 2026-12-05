@@ -56,17 +56,17 @@
     "priority": 7
   },
   {
-    "id": "zuida-xyz",
-    "name": "最大资源",
-    "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
+    "id": "bfzy-tv",
+    "name": "暴风资源",
+    "baseUrl": "https://bfzyapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 8
   },
   {
-    "id": "wujinzy-me",
-    "name": "无尽资源",
-    "baseUrl": "https://api.wujinapi.me/api.php/provide/vod",
+    "id": "zuida-xyz",
+    "name": "最大资源",
+    "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 9
